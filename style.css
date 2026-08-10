@@ -1,0 +1,277 @@
+@charset "UTF-8";
+
+html,body{
+    margin: 0;
+    padding: 0;
+	  height: 100vh;
+	  font-size: 16px;;
+    text-align: center;
+}
+
+h1{
+  width: 120px;
+  height: 27px;
+}
+
+picture {
+    display: block;
+    width: 100%;
+}
+
+picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+h2{
+    font-family: "Hiragino Kaku Gothic ProN";
+    font-size: 24px;
+    font-weight: 600;
+    padding-top: 130px;
+    padding-bottom: 65px;
+}
+
+.wrapper{
+    width:960px;
+    margin:0 auto;
+    padding-top:121px;
+    padding-bottom: 122px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:180px;
+}
+
+#menubar li{
+  font-size: 14.4px;
+  font-weight: 300;
+  margin-right:30px;
+}
+a:link,a:visited{
+  text-decoration: none;
+  color: black;
+}
+
+#menubar>ul{
+  display: flex;
+  list-style: none;
+  margin: 0;padding: 0;
+}
+
+body {
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+               "Yu Gothic", "YuGothic",
+               "Meiryo",
+               sans-serif;
+}
+
+#About,#Works,#News,#Contact{
+  padding-left: 15%;
+  padding-right: 15%;
+}
+
+.pro{
+  padding-left: 15%;
+  padding-right: 15%;
+  text-align: left;
+}
+/*PCでのworks表示*/
+.works_container {
+    display: grid;
+    grid-template-columns: repeat(3, 266px);
+    column-gap: 29.8px;
+    row-gap: 23px;
+    justify-content: center;
+}
+
+.works_container img {
+    width: 266px;
+    display: block;
+}
+
+/*↓ニュース欄の設定*/
+#News{
+    width:960px;
+    margin:100px auto;
+}
+
+#News h2{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.news-list{
+    display:grid;
+    grid-template-columns:150px 1fr;
+}
+
+.news-list dt,
+.news-list dd{
+    padding:20px 15px;
+    border-top:1px solid #ccc;
+    margin:0;
+}
+
+.news-list,dd:last-child{
+    border-bottom:1px solid #ccc;
+}
+
+/*↓お問い合わせフォームの設定*/
+.form-group{
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.form-group label{
+  width: 180px;
+}
+
+.form-group input{
+  flex: 1;
+  width: 729px;
+  height: 44px;
+}
+
+.form-group textarea{
+  flex: 1;
+  width: 729px;
+  height: 166px;
+}
+
+button{
+  width: 200px;
+  height: 52px;
+  background: black;
+  color: white;
+}
+footer{
+  background: black;
+  color: white;
+  font-size: 8px;
+  font-weight: 300;
+  width: auto;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   スマホ用
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    /* ヘッダー */
+    .wrapper {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 15px 0 10px;
+        display: block;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+    /* My Work */
+    .wrapper h1 {
+        width: auto;
+        height: auto;
+        margin: 0 0 15px;
+        text-align: center;
+    }
+
+    .wrapper h1 img {
+        width: 120px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    /* メニュー */
+    #menubar {
+        width: 100%;
+        margin: 0;
+    }
+
+    #menubar > ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    #menubar li {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    #menubar li img {
+        width: 22px;
+        height: auto;
+        display: block;
+    }
+}
+
+    /* 共通の横幅・余白 */
+    #About,#Works,#News,#Contact {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    /* 見出し */
+    h2 {
+        font-size: 16px;
+        padding: 30px 0;
+    }
+
+
+    /* Works */
+    .works_container {
+        grid-template-columns: 345px;
+        justify-content: center;
+        row-gap: 15px;
+    }
+
+    .works_container img {
+        width: 345px;
+        height: 225px;
+        object-fit: cover;
+    }
+
+
+    /* News */
+    #News {
+        width: auto;
+        margin: 80px 15px;
+    }
+
+    .news-list {
+        grid-template-columns: 90px 1fr;
+    }
+
+    .news-list dt,
+    .news-list dd {
+        padding: 10px 5px;
+        font-size: 10px;
+    }
+
+
+    /* Contact */
+    .form-group label {
+        width: 70px;
+        font-size: 10px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+}
